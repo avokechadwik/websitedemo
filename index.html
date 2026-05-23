@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Night Market | Premium Gear</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="wrapper animate-page">
+
+        <aside class="side-nav">
+
+            <div class="page-indicator">
+                NIGHT MARKET / EST. 2026
+            </div>
+
+        </aside>
+
+        <div class="main-workspace">
+
+            <main class="main-panel">
+
+                <header class="top-header">
+
+                    <nav class="nav-links">
+                        <a href="#" class="active">Home</a>
+                        <a href="#products-section">Products</a>
+                        <a href="#about-section">About</a>
+                    </nav>
+
+                </header>
+
+                <section class="hero-content">
+
+                    <span class="tag">New Arrival</span>
+
+                    <h1 id="product-title">Backpack</h1>
+
+                    <p id="product-desc">
+                        The design takes inspiration from raw architectural geometry and is built cleanly to house your devices.
+                    </p>
+
+                    <button class="cta-btn" id="hero-details-btn">
+                        See details
+                    </button>
+
+                </section>
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=1000"
+                        alt="Premium Backpack"
+                        class="hero-image"
+                        id="main-product-img"
+                    >
+
+                </div>
+
+                <footer class="bottom-panel">
+
+                    <div class="story-thumb"></div>
+
+                    <div class="story-data">
+
+                        <div class="info-block">
+                            <h4>Stories</h4>
+                            <p>Our endless search</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h4>Attention to Details</h4>
+                            <p>Since the first day</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h4>Products for everyone</h4>
+                            <p>Keep premium affordable</p>
+                        </div>
+
+                    </div>
+
+                    <div class="slider-controls" id="next-product-btn">
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+
+                </footer>
+
+                <div class="social-sidebar">
+                    <a href="#">Fb</a>
+                    <a href="#">In</a>
+                    <a href="#">Tw</a>
+                </div>
+
+            </main>
+
+            <section id="products-section" class="products-grid-section">
+
+                <h2>Our Collection</h2>
+
+                <div class="products-grid" id="catalog-grid"></div>
+
+            </section>
+
+            <footer id="about-section" class="about-footer-section">
+
+                <div class="about-content">
+
+                    <h2>Our Story</h2>
+
+                    <p>
+                        Night Market balances functional utility with clean architectural design.
+                    </p>
+
+                </div>
+
+                <div class="footer-bottom">
+
+                    <div class="footer-icons">
+
+                        <a href="#">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="ri-tiktok-fill"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="ri-mail-line"></i>
+                        </a>
+
+                    </div>
+
+                    <p class="copyright">
+                        © 2026 Night Market. All rights reserved.
+                    </p>
+
+                </div>
+
+            </footer>
+
+        </div>
+
+    </div>
+
+    <div class="cart-trigger" id="cart-open-btn">
+        <i class="ri-shopping-bag-line"></i>
+        <span id="cart-badge" class="cart-badge">0</span>
+    </div>
+
+    <div class="modal-overlay" id="product-modal">
+
+        <div class="modal-card">
+
+            <button class="modal-close-btn" id="modal-close-btn">
+                <i class="ri-close-line"></i>
+            </button>
+
+            <div class="modal-grid">
+
+                <div class="modal-image-panel">
+
+                    <img id="modal-img" src="" alt="">
+
+                </div>
+
+                <div class="modal-details-panel">
+
+                    <h3 id="modal-title"></h3>
+
+                    <div class="modal-rating" id="modal-rating-container"></div>
+
+                    <p class="modal-price" id="modal-price"></p>
+
+                    <p class="modal-desc" id="modal-desc"></p>
+
+                    <div class="option-group">
+
+                        <span class="option-label">Color</span>
+
+                        <div class="color-swatches" id="modal-colors"></div>
+
+                    </div>
+
+                    <div class="option-group">
+
+                        <span class="option-label">Size</span>
+
+                        <div class="size-selectors" id="modal-sizes"></div>
+
+                    </div>
+
+                    <button class="modal-add-btn" id="modal-add-to-cart">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+
+        <div class="cart-header">
+
+            <h3>Your Cart</h3>
+
+            <div class="cart-close" id="cart-close-btn">
+                <i class="ri-close-line"></i>
+            </div>
+
+        </div>
+
+        <div class="cart-body" id="cart-items-container"></div>
+
+        <div class="cart-footer">
+
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total-display">$0.00</span>
+            </div>
+
+            <button class="checkout-btn">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <div class="checkout-overlay" id="checkout-overlay">
+
+        <div class="checkout-modal">
+
+            <button class="checkout-close-btn" id="checkout-close-btn">
+                <i class="ri-close-line"></i>
+            </button>
+
+            <h2>Checkout</h2>
+
+            <form class="checkout-form" id="checkout-form">
+
+                <div class="form-grid">
+
+                    <input type="text" placeholder="First Name" required>
+
+                    <input type="text" placeholder="Last Name" required>
+
+                    <input type="email" placeholder="Email Address" required>
+
+                    <input type="tel" placeholder="Phone Number" required>
+
+                    <input type="text" placeholder="Credit Card Number" required>
+
+                    <input type="text" placeholder="Card Holder Name" required>
+
+                    <input type="text" placeholder="MM/YY" required>
+
+                    <input type="text" placeholder="CVV" required>
+
+                    <input type="text" placeholder="Country" required>
+
+                    <input type="text" placeholder="City" required>
+
+                    <input type="text" placeholder="Address" required>
+
+                    <input type="text" placeholder="ZIP Code" required>
+
+                </div>
+
+                <button type="submit" class="pay-btn">
+                    Complete Payment
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
